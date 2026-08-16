@@ -36,7 +36,7 @@ func Generate(deps []manifest.Dependency) Document {
 		Metadata: map[string]string{
 			"schema": "sbom.example/v1",
 			"tool":   "dep-vuln-scanner",
-			"count":  strconv.Itoa(len(comps) - 1),
+			"count":  strconv.Itoa(len(deps)),
 		},
 		Components: comps,
 	}
